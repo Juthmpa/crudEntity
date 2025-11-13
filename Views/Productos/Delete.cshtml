@@ -1,0 +1,18 @@
+@model CrudEntity.Models.Producto
+
+<h2>Eliminar Producto</h2>
+
+<h4>¿Estás seguro que deseas eliminar este producto?</h4>
+
+<table class="table table-bordered">
+    <tr><th>ID</th><td>@Model.Id</td></tr>
+    <tr><th>Nombre</th><td>@Model.Nombre</td></tr>
+    <tr><th>Precio</th><td>@Model.Precio</td></tr>
+    <tr><th>Stock</th><td>@Model.Stock</td></tr>
+</table>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a class="btn btn-secondary" href="/Productos">Volver</a>
+</form>

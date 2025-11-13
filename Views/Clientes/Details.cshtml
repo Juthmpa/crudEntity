@@ -1,0 +1,12 @@
+@model CrudEntity.Models.Cliente
+
+<h2>Detalles del Cliente</h2>
+
+<table class="table table-bordered">
+    <tr><th>ID</th><td>@Model.Id</td></tr>
+    <tr><th>Nombre</th><td>@Model.Nombre</td></tr>
+    <tr><th>Correo</th><td>@Model.Correo</td></tr>
+    <tr><th>Teléfono</th><td>@Model.Telefono</td></tr>
+</table>
+
+<a class="btn btn-secondary" href="/Clientes">Volver</a>

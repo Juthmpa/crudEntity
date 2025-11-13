@@ -1,0 +1,18 @@
+@model CrudEntity.Models.Cliente
+
+<h2>Eliminar Cliente</h2>
+
+<h4>¿Estás segura que deseas eliminar este cliente?</h4>
+
+<table class="table table-bordered">
+    <tr><th>ID</th><td>@Model.Id</td></tr>
+    <tr><th>Nombre</th><td>@Model.Nombre</td></tr>
+    <tr><th>Correo</th><td>@Model.Correo</td></tr>
+    <tr><th>Teléfono</th><td>@Model.Telefono</td></tr>
+</table>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a class="btn btn-secondary" href="/Clientes">Volver</a>
+</form>
